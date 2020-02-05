@@ -14,9 +14,10 @@ Main reason is because it's free. Extremly easy to deploy and add resources as d
 
 That's all!
 
+Want a database, go to resources, choose your environment and done.
+
 Unfortunately it also has its **limitations**, for example elasticsearch is not free(67$), Redis it's free, but depends on sidekiq based on linux systems, our environment was made completelty on windows OS.
 
-We were looking for an environment that allowed us to expose an api quickly and without complications, even we can use our bash console as the environment we use actually
 
 ## Try it!
 Url a heroku, recomiendo postman bla bla bla
