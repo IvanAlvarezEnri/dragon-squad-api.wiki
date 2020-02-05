@@ -30,6 +30,6 @@ The endpoint takes some coordinates such as LATITUDE, LONGITUDE and a RANGE sear
     Integer : order_by_price-> Optional. 0(DESC) 1(ASC). Order by price 
     Integer : page -> Optional. 0 by default. The actual page of the room list paginated (20 per page).
 > https://dragonsapi.herokuapp.com/api/v1/rooms?lat=40.00000000000&lng=-3.000000000000&range=50000
-
+***
 
 
