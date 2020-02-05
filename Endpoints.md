@@ -12,3 +12,24 @@ We have done this creating random latitudes and longitudes near to Madrid and us
 > https://dragonsapi.herokuapp.com/api/v1/locations?location=mad
 
 ***
+## GET /rooms?lat=X.X&lng=Y.Y&range=Z.Z
+We call to ROOMS endpoint which returns a list of rooms that we find with the parameters sent inside the request.
+The endpoint takes some coordinates such as LATITUDE, LONGITUDE and a RANGE search. The idea behind including a range is to perform a broader search in the indicated distance.
+
+### Why we did like that?
+
+- Following this way with this params, we can perform the search from any point and expand our focus by expanding or reducing the range, as if using a zoom on a map.
+- Pros: We can find results close to our point of interest, especially if it lacks rooms.
+- Cons: We can indicate the coordinates we want without taking advantage of the starting point with the url / locations, this may seem confusing for the user
+### Fields
+    Float : lat -> Can't be blank. Latitude
+    Float : lng -> Can't be blank. Longitude
+    Float : range  -> Can't be blank. Distance for creating a boundary box
+    Float : max_price -> Can't be blank. Distance for creating a boundary box
+    Integer : popular -> Optional. 0(ASC) 1(DESC). Order by popularity
+    Integer : order_by_price-> Optional. 0(DESC) 1(ASC). Order by price 
+    Integer : page -> Optional. 0 by default. The actual page of the room list paginated (20 per page).
+> https://dragonsapi.herokuapp.com/api/v1/rooms?lat=40.00000000000&lng=-3.000000000000&range=50000
+
+
+
