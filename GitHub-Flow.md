@@ -20,4 +20,4 @@ It should we as clear as possible, explaining what you have done to avoid to see
    - Fix conflicts
    - Choose Tair as a reviewer
 
-https://cdn.discordapp.com/attachments/671300194716876807/674657760771702794/sdf.JPG
+![](https://cdn.discordapp.com/attachments/671300194716876807/674657760771702794/sdf.JPG)
