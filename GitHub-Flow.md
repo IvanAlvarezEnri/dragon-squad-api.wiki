@@ -1,3 +1,1 @@
-Anarki 
-
-As most branches as possible
+As our PR Tair recommended, we have chosen the methodology of Github flow https://guides.github.com/introduction/flow/
