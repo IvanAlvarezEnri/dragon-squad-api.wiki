@@ -1,5 +1,7 @@
 # Basic usage and example of making an API with Grape
 
+> Project of the guide [here](https://github.com/saitama1899/grape_api_guide)
+
 The point of this project is to learn how to use [Grape](https://github.com/ruby-grape/), work and define its related tools, and as documentation for anyone who wants to understand how the core of the main project will work. This guide is also mentioning how to work with models and RSpec, and will serve as a reminder of good practices and steps to follow.
 
 Good practices that I'll recommend following this project and any project (and as a reminder for myself):
