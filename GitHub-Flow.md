@@ -15,7 +15,7 @@ It should we as clear as possible, explaining what you have done to avoid to see
    - Run an Rspec, all new and old thest must pass.
    - Play with postman too
 
-Pull request
+## Pull request
    - Always merge with your parent branch, develop usually
    - Fix conflicts
    - Choose Tair as a reviewer
