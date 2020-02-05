@@ -20,4 +20,4 @@ Unfortunately it also has its **limitations**, for example elasticsearch is not 
 
 
 ## Try it!
-This is our main URI https://dragonsapi.herokuapp.com/api/v1/, in our wiki you can find our endpoints explained, enjoy!
+This is our main URI https://dragonsapi.herokuapp.com/, in our wiki you can find our endpoints explained, enjoy!
