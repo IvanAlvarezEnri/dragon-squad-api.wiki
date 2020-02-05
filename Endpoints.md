@@ -7,6 +7,12 @@ We have done this creating random latitudes and longitudes near to Madrid and us
 - Stock ONLY the locations registered by the users. 
 - By limiting it to the area of ​​Madrid, we can implement an endpoint that returns the rooms to us in locations near the given location, calculating a range with the bounds. If we covered more territory, it would be less efficient to test.
 
+### Why we have done this?
+
+- The OpenCage API does not support autocompletion nor partial matching. Tested by us and confirmed by contacting them.
+- Pros: It allows a goos scalability and gives us more freedom: we can be more precise at searching, we can sort by countof rooms and show it to the users.
+- Cons: Our server wil have more work to do.
+
 ### Fields
     String : location -> Can't be blank. This field gets the text for the location autofill
 > https://dragonsapi.herokuapp.com/api/v1/locations?location=mad
@@ -38,6 +44,6 @@ The ROOMS/ID endpoint returns an object with all the necessary fields of a speci
 
 - We have taken this structure because it seems the most logical to have so much resemblance with the usual method SHOW
 - Pros: It gives us the possibility to scale the room model and add more fields or even add user information (through a 'join') or location.
-- Contra: The frontend has to do another request to our api
+- Cons: The frontend has to do another request to our api
 > https://dragonsapi.herokuapp.com/api/v1/rooms/10
 
