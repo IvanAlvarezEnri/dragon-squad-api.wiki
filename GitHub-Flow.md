@@ -12,7 +12,7 @@ No matter how many commits you want to do, we decided to do **baby steps** for e
 It should we as clear as possible, explaining what you have done to avoid to see the code to understand your attached message.
 
 ## Before to push
-   - Run an Rspec, all new and old thest must pass.
+   - Run an Rspec, all new and old test must pass.
    - Play with postman too
 
 ## Pull request
