@@ -31,5 +31,13 @@ The endpoint takes some coordinates such as LATITUDE, LONGITUDE and a RANGE sear
     Integer : page -> Optional. 0 by default. The actual page of the room list paginated (20 per page).
 > https://dragonsapi.herokuapp.com/api/v1/rooms?lat=40.00000000000&lng=-3.000000000000&range=50000
 ***
+## GET /rooms/:id
+The ROOMS/ID endpoint returns an object with all the necessary fields of a specific room, this object will be more extensive than the one sent in the previous endpoint. The endpoint collects an ID that can be extracted from the previous rooms list
 
+###Why we have done this?
+
+- We have taken this structure because it seems the most logical to have so much resemblance with the usual method SHOW
+- Pros: It gives us the possibility to scale the room model and add more fields or even add user information (through a 'join') or location.
+- Contra: The frontend has to do another request to our api
+> https://dragonsapi.herokuapp.com/api/v1/rooms/10
 
