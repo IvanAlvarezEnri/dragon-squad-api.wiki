@@ -17,7 +17,7 @@ That's all!
 Want a database? Go to resources, choose your environment and done. Even you can use the bash console as in your local environment.
 
 
-Unfortunately it also has its **limitations**, for example elasticsearch is not free(67$), Redis it's free, but depends on sidekiq based on linux systems, our environment was made completelty on windows OS.
+Unfortunately it also has its **limitations**, for example elasticsearch is not free(67$), Redis it's free, but depends on sidekiq based on linux systems, our environment was made completelty on windows OS. You can not drop your database, but there's an option in the website to do it.
 
 
 ## Try it!
