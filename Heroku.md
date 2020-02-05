@@ -1,7 +1,7 @@
 ## Hero... what?
 Heroku is a **cloud platform as a service (PaaS)** supporting several programming languages. Applications that are run on Heroku typically have a unique domain (typically "applicationname.herokuapp.com") used to route **HTTP requests** to the correct dyno. Heroku's Git server handles application repository pushes from permitted users.
 
-## Why our eleccion?
+## Why our election?
 Main reason is because it's free. Extremly easy to deploy and add resources as database, etc.
 
 `$ heroku login`
