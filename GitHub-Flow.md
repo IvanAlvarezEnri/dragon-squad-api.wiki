@@ -1,7 +1,7 @@
 As our PR Tair recommended, we have chosen the methodology of Github flow https://guides.github.com/introduction/flow/ but 
 using a DEVELOP branch to apply our changes and only using MASTER to make deployments to heroku.
 
-![GitHuw Flow example](https://media-blog.sashido.io/content/images/2018/02/Screen-Shot-2018-02-07-at-4.11.05-PM.png)
+![GitHuw Flow example](https://arccwiki.uwyo.edu/images/1/19/GitHub_Flow_steps.png)
 
 ## Branches
 - Master
