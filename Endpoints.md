@@ -1,5 +1,3 @@
-![](https://trello-attachments.s3.amazonaws.com/5e2caf3fe15f6d76d6af8f04/931x900/0afd6513a06b909e5d4bb91152adc798/diagrama_badi.jpg)
-
 ##  GET /locations?location=name
 This endpoint will return a list of possible locations that the user may write. It will work as a predictive search for the frontend.
 
